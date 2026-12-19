@@ -1,0 +1,43 @@
+schema: spec-driven
+
+context: |
+  Language: Chinese
+  All artifacts must be written in Chinese.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+  This is a stack-neutral AI coding workspace; no application exists yet.
+  Node.js is used only for local OpenSpec tooling, not as an application decision.
+  Read AGENTS.md, docs/architecture.md and docs/workflow.md before planning.
+  Harness means explicit context, reproducible checks and evidence-based feedback.
+  Follow Superpowers-inspired clarification, small tasks, TDD and systematic debugging.
+  The official Superpowers plugin is not installed by this scaffold.
+  openspec/specs is the current requirements source of truth.
+  Keep implementation plans in the change tasks.md, not in a second planning system.
+  npm run check currently validates specifications only, not application behavior.
+githubCopilot:
+  cloudAgent: false
+skillsScope: project
+
+rules:
+  proposal:
+    - State the problem, scope, non-goals, affected capabilities and acceptance criteria.
+    - Do not select an application stack unless the change actually requires it.
+  specs:
+    - Give every requirement concrete scenarios including relevant failure cases.
+    - Keep structural headings in English and normative SHALL/MUST keywords.
+  design:
+    - Explain alternatives, boundaries, risks and applicable rollback steps.
+    - For the first application change, define real test, lint and build commands.
+  tasks:
+    - Use small checkable tasks with affected files, dependencies and verification commands.
+    - For behavior changes, include a failing test before the minimal implementation.
+    - Include review, focused verification and npm run check before completion.
+
+operations:
+  apply:
+    guidance:
+      - Follow the approved scope and keep change artifacts aligned with discoveries.
+      - Report actual verification results and explicitly identify checks not run.
+  archive:
+    guidance:
+      - Confirm acceptance evidence and task completion before archiving.
+      - Do not treat archive as permission to commit, push or merge.
