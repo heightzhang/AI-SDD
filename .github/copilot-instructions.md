@@ -6,5 +6,6 @@
 OpenSpec 官方技能由 CLI 以 project scope 生成，位于 `.agents/skills/`。
 优先使用与任务匹配的技能，项目上下文及产物规则位于 `openspec/config.yaml`。
 
-当前项目尚无应用技术栈。`npm run check` 仅校验规格，不能报告为业务测试通过。
+当前项目是 Java 17 + Spring Boot 与 Vue 的无数据库骨架，工具链和启动前提见 README。
+`npm run check` 包含规格、后端、前端及真实浏览器联调；未执行的检查不得声称通过。
 不要声称已安装或执行 Superpowers 官方技能：本骨架只吸收其开发方法。

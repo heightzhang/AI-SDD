@@ -2,12 +2,23 @@
   "name": "ai-ssd",
   "version": "0.1.0",
   "private": true,
-  "description": "Stack-neutral AI coding workspace with Harness, OpenSpec and Superpowers-inspired workflows.",
+  "description": "Java 17 and Vue full-stack scaffold with specification-driven engineering checks.",
   "engines": {
-    "node": ">=22.20.0"
+    "node": "^24.15.0",
+    "npm": ">=11"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^24.15.0",
+      "onFail": "error"
+    }
   },
   "scripts": {
-    "check": "npm run spec:validate",
+    "check": "npm run spec:validate && npm run check:backend && npm run check:frontend && npm run check:e2e",
+    "check:backend": "cd backend && ./mvnw --batch-mode --no-transfer-progress verify",
+    "check:frontend": "npm --prefix frontend run check",
+    "check:e2e": "npm --prefix frontend run test:e2e",
     "spec:validate": "openspec validate --all --strict --no-interactive",
     "spec:list": "openspec list",
     "spec:new": "openspec new change",
